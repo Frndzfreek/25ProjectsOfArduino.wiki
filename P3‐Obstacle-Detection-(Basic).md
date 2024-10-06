@@ -1,0 +1,3 @@
+**Welcome to 25ProjectsOfArduino!!** So Moving forward with the mission 3, here we are using ultrasonic sensor, piezo buzzer and Arduino to detect and hindrance or obstacle or any objects when placed in front of the ultrasonic sensor it buzzes out and the distance converted to centimeter(cm) will be projected on the serial monitor. The distance can be adjusted upto a range of 24 inches. Look out for the link to virtual simulation!!
+![P3-Obstacle Detection(Basic)](https://github.com/user-attachments/assets/9316adeb-4b9b-4f18-8cf2-598ee3d1d5ac)
+https://www.tinkercad.com/things/e4Trbb3Shxv-p3-obstacle-detectionbasic?sharecode=F_JDcAoSlfOz96uVtLrjXNe_13ryu3v9K54HyMssAwo
