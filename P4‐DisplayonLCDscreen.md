@@ -1,0 +1,3 @@
+Welcome to 25ProjectsOfArduino!! Moving forward with the FOURTH project, It's all about basic display of texts on LCD screen with Arduino UNO R3. Here we are operating with LCD screen, Arduino and a resistor. By using all of this, we display basic text of "Hello World" on the LCD screen. What we learn from this is that how to display output on a screen for any different projects.
+![P4-DisplayonLCDscreen](https://github.com/user-attachments/assets/4fca9cb1-23cd-40bc-82ba-8b62bce822b2)
+https://www.tinkercad.com/things/4XPZJ0NwCgN-p4-displayonlcdscreen?sharecode=VP1mu7gtqiA8Nn31s0h7TV1waf4ACPvCUHPLJJdaMb0
