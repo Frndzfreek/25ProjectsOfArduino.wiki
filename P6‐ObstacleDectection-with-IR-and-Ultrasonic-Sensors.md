@@ -1,0 +1,3 @@
+*Welcome to 25ProjectsOfArduino*!!.Here we learn to find the place of hidden things emitting IR rays or just detecting any hindrance by IR and Ultrasonic sensors which is connected to a Peizo buzzer so that when such is detected it makes sound which can be replaced by LED to avoid noise. Here is the virtual demonstration in Tinker Cad. **The link is below and the code is found in the Repository***.
+![Screenshot 2025-02-02 175637](https://github.com/user-attachments/assets/16d79014-3d1d-4a4e-9397-3f7a0eb0f0a8)
+https://www.tinkercad.com/things/c4q5xUmQx0C-p6-object-detection-using-ir-and-ultrasonic-sensors?sharecode=N14K7xwEXh5CIyBIzjqz0jKZ_EreTrDkWWOkGOZFo38
